@@ -6,7 +6,7 @@ Built using HTML, CSS (Flexbox, animations, custom HarryP font), and JavaScript 
 
 ## 🌐 Live Demo
 
-[Click here to view the live project](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME)
+[Click here to view the live project](https://saifmalkurdi.github.io/magical-characters/)
 
 ---
 
